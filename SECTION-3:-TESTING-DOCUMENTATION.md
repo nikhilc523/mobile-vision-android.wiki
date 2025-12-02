@@ -105,108 +105,16 @@ Verify that the fall detection system correctly processes camera input, extracts
 - Text-to-Speech announces: "Fall detected!"
 - Phone vibrates
 - Countdown timer starts (e.g., 20 seconds)
+<img width="660" height="1434" alt="IMG_8474" src="https://github.com/user-attachments/assets/b0872983-4461-475d-a1d0-c4eeae8c2eeb" />
 
 ✅ **Emergency Alert:**
 - Full-screen red dialog
 - Large countdown number
 - "I'm OK" button visible
 - Warning icon displayed
+<img width="660" height="1434" alt="IMG_8475" src="https://github.com/user-attachments/assets/cf6a0852-2e30-40bd-b71a-f03f75d2ef07" />
 
-### Screenshot Requirements
 
-**SCREENSHOT 3.2c - Active Image (Fall Position)**
-
-**What to capture:**
-- Person in fallen/horizontal position
-- High fall probability (>85%)
-- Moment before emergency dialog appears
-
-**Instructions:**
-1. Continue monitoring
-2. Simulate a fall (lie down quickly)
-3. Capture screenshot showing high fall probability
-
-**PLACE SCREENSHOT 3.2c HERE**
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  SCREENSHOT 3.2c - Active Image (Fall Detected)         │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  Fall Detection                    FPS: 26              │
-│  ┌──────────────────────────────────────────┐          │
-│  │                                            │          │
-│  │         [Person Lying Down]               │          │
-│  │              🤸                            │          │
-│  │         Horizontal position               │          │
-│  │         Fall detected!                    │          │
-│  │                                            │ Fall: 92%│
-│  └──────────────────────────────────────────┘          │
-│                                                          │
-│          [Stop Monitoring]                              │
-│                                                          │
-│  [Home] [Logs] [Posture] [Settings]                    │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-```
-
-**Annotations:**
-- ✅ FPS: 26 (still processing)
-- ✅ Fall probability: 92% (HIGH - fall detected!)
-- ✅ Person in horizontal position
-- ✅ Emergency alert about to trigger
-
----
-
-**SCREENSHOT 3.2d - Emergency Alert Dialog**
-
-**What to capture:**
-- Full-screen emergency countdown dialog
-- Countdown timer active
-- "I'm OK" button visible
-
-**Instructions:**
-1. Let the fall probability exceed 85%
-2. Emergency dialog will appear automatically
-3. Capture screenshot of the countdown dialog
-
-**PLACE SCREENSHOT 3.2d HERE**
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  SCREENSHOT 3.2d - Emergency Alert Dialog               │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │                                                  │    │
-│  │              ⚠️  WARNING  ⚠️                    │    │
-│  │                                                  │    │
-│  │           FALL DETECTED!                        │    │
-│  │                                                  │    │
-│  │                  18                             │    │
-│  │                                                  │    │
-│  │      Sending emergency alert in                 │    │
-│  │           18 seconds                            │    │
-│  │                                                  │    │
-│  │                                                  │    │
-│  │         ┌──────────────────┐                    │    │
-│  │         │    I'm OK        │                    │    │
-│  │         └──────────────────┘                    │    │
-│  │                                                  │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-```
-
-**Annotations:**
-- ✅ Full-screen red background
-- ✅ Warning icon visible
-- ✅ "FALL DETECTED!" message
-- ✅ Countdown: 18 seconds
-- ✅ "I'm OK" button (green)
-- ✅ Clear and urgent UI
-
----
 
 ## SECTION 3.3: POSTURE MONITORING TESTING
 
@@ -320,53 +228,7 @@ Verify the complete emergency alert workflow from fall detection to SMS sending.
 - No SMS sent
 - Returns to monitoring
 
-### Screenshot Requirements
-
-**SCREENSHOT 3.4a - Emergency Countdown (Mid-countdown)**
-
-**What to capture:**
-- Emergency dialog with countdown in progress
-- Timer showing mid-range value (e.g., 12 seconds)
-
-**PLACE SCREENSHOT 3.4a HERE**
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  SCREENSHOT 3.4a - Emergency Countdown                  │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │                                                  │    │
-│  │              ⚠️  WARNING  ⚠️                    │    │
-│  │                                                  │    │
-│  │           FALL DETECTED!                        │    │
-│  │                                                  │    │
-│  │                  12                             │    │
-│  │                                                  │    │
-│  │      Sending emergency alert in                 │    │
-│  │           12 seconds                            │    │
-│  │                                                  │    │
-│  │      [Phone is vibrating]                       │    │
-│  │      [TTS: "Fall detected!"]                    │    │
-│  │                                                  │    │
-│  │         ┌──────────────────┐                    │    │
-│  │         │    I'm OK        │                    │    │
-│  │         └──────────────────┘                    │    │
-│  │                                                  │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-```
-
-**Annotations:**
-- ✅ Countdown: 12 seconds
-- ✅ Red background (urgent)
-- ✅ Warning icon
-- ✅ "I'm OK" button visible
-- ✅ Clear messaging
-
----
-
+<img width="660" height="1434" alt="IMG_8475" src="https://github.com/user-attachments/assets/cf6a0852-2e30-40bd-b71a-f03f75d2ef07" />
 ### Test Case 3.4.2: SMS Alert Sending
 
 **Test Steps:**
@@ -385,52 +247,9 @@ Verify the complete emergency alert workflow from fall detection to SMS sending.
 - GPS coordinates included (if enabled)
 - Emergency contacts pre-filled as recipients
 - User can review and send
+<img width="660" height="1434" alt="IMG_8476" src="https://github.com/user-attachments/assets/6907f30f-8c5d-4735-a211-ad7b0fe5969e" />
 
-### Screenshot Requirements
 
-**SCREENSHOT 3.4b - SMS Composer with Pre-filled Message**
-
-**What to capture:**
-- SMS composer screen
-- Pre-filled emergency message
-- GPS coordinates (if enabled)
-- Emergency contact numbers
-
-**PLACE SCREENSHOT 3.4b HERE**
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  SCREENSHOT 3.4b - SMS Emergency Alert                  │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  Messages                                    [Send]     │
-│                                                          │
-│  To: +1234567890, +0987654321                          │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │                                                  │    │
-│  │  FALL DETECTED! I need help.                   │    │
-│  │                                                  │    │
-│  │  Location:                                      │    │
-│  │  https://maps.google.com/?q=37.7749,-122.4194  │    │
-│  │                                                  │    │
-│  │  Sent from Fall Detection App                  │    │
-│  │                                                  │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  [Emoji] [Camera] [Mic]                    [Send]      │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-```
-
-**Annotations:**
-- ✅ Emergency contacts in "To:" field
-- ✅ Pre-filled message: "FALL DETECTED! I need help."
-- ✅ GPS coordinates included
-- ✅ Ready to send
-- ✅ User can review before sending
-
----
 
 ## SECTION 3.5: SESSION LOGGING TESTING
 
