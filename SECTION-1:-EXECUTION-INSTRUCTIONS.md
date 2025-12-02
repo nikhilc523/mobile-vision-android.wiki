@@ -171,6 +171,7 @@ temp/
 4. **Verify Connection:**
    - In Android Studio, check the device dropdown (next to the Run button)
    - You should see your device name (e.g., "Pixel 5", "Samsung Galaxy S21")
+<img width="1205" height="678" alt="Screenshot 2025-12-02 at 10 04 20 AM" src="https://github.com/user-attachments/assets/258bae40-d476-400c-b3f7-1d691dbccda3" />
 
 #### B. Run the App
 
@@ -182,6 +183,7 @@ temp/
    - Click the green **Run** button (▶️) in the toolbar
    - OR: Run → Run 'app'
    - OR: Press `Shift + F10` (Windows/Linux) or `Control + R` (macOS)
+<img width="1237" height="662" alt="Screenshot 2025-12-02 at 10 05 00 AM" src="https://github.com/user-attachments/assets/e7f6e945-1682-4b0f-8cc6-ebb33a9c3271" />
 
 3. **Wait for Build and Installation:**
    - Gradle will build the APK (1-3 minutes on first build)
@@ -201,23 +203,6 @@ temp/
      - FPS counter in the top-left corner
      - Bottom navigation bar with 4 tabs: Home, Logs, Posture, Settings
 
-### Screenshot 1.4: Application Running
-
-**TAKE THIS SCREENSHOT:**
-- Show the app running on your Android device
-- Capture the Home screen with camera preview
-- Make sure all UI elements are visible
-
-**PLACE SCREENSHOT 1.4 HERE**
-
-**What to show in the screenshot:**
-- ✅ App title bar: "Fall Detection"
-- ✅ Camera preview showing live feed
-- ✅ "Start Monitoring" button (green)
-- ✅ FPS counter (top-left corner)
-- ✅ Fall probability display (should show "0.00" initially)
-- ✅ Bottom navigation bar with 4 tabs: Home, Logs, Posture, Settings
-- ✅ Current tab highlighted (Home)
 
 ---
 
