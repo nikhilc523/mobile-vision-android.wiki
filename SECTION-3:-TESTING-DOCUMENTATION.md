@@ -394,106 +394,12 @@ Verify that the posture monitoring system analyzes body angles and provides AI-p
 - Good posture percentage high
 - Average score: 70+
 
-### Screenshot Requirements
+![IMG_8468](https://github.com/user-attachments/assets/2affaa1c-604d-4cfd-91ed-5fe7a11376b0)
 
-**SCREENSHOT 3.3a - Good Posture During Monitoring**
-
-**What to capture:**
-- Home screen with person in good posture
-- Camera preview showing upright position
-- Active monitoring
-
-**Instructions:**
-1. Start monitoring
-2. Sit/stand with good posture
-3. Take screenshot showing good posture in camera
-
-**PLACE SCREENSHOT 3.3a HERE**
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  SCREENSHOT 3.3a - Good Posture Monitoring              │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  Fall Detection                    FPS: 27              │
-│  ┌──────────────────────────────────────────┐          │
-│  │                                            │          │
-│  │         [Person Sitting]                  │          │
-│  │              🧘                            │          │
-│  │         Back straight                     │          │
-│  │         Shoulders level                   │          │
-│  │         Good posture                      │          │
-│  │                                            │  Fall: 4%│
-│  └──────────────────────────────────────────┘          │
-│                                                          │
-│          [Stop Monitoring]                              │
-│                                                          │
-│  [Home] [Logs] [Posture] [Settings]                    │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-```
-
-**Annotations:**
-- ✅ Person sitting upright
-- ✅ Back straight
-- ✅ Shoulders aligned
-- ✅ Good posture visible
+![IMG_8469](https://github.com/user-attachments/assets/6e13341d-4e4c-4fd9-8eb0-d376dd106067)
 
 ---
 
-**SCREENSHOT 3.3b - Posture Analysis Results (Good)**
-
-**What to capture:**
-- Posture tab showing analysis results
-- Good posture score (70-100)
-- AI recommendations
-- Summary statistics
-
-**Instructions:**
-1. After monitoring for 15+ seconds, stop monitoring
-2. Navigate to "Posture" tab
-3. Take screenshot showing analysis results
-
-**PLACE SCREENSHOT 3.3b HERE**
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  SCREENSHOT 3.3b - Posture Analysis (Good)              │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  Posture Analysis                                       │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  Summary                                        │    │
-│  │  Total: 3 | Good: 100% | Avg Score: 88        │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  🤖 Score: 92 | EXCELLENT                      │    │
-│  │  Time: 2:45 PM                                  │    │
-│  │  Neck: 172° | Spine: 178° | Shoulders: 2°     │    │
-│  │  💡 Excellent posture! Keep it up.             │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  🤖 Score: 88 | GOOD                           │    │
-│  │  Time: 2:45 PM                                  │    │
-│  │  Neck: 168° | Spine: 175° | Shoulders: 3°     │    │
-│  │  💡 Great posture. Slightly tilt head back.    │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  [Home] [Logs] [Posture] [Settings]                    │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-```
-
-**Annotations:**
-- ✅ Summary shows 100% good posture
-- ✅ High scores (88, 92)
-- ✅ Status: EXCELLENT, GOOD
-- ✅ Gemini AI icon (🤖)
-- ✅ Positive recommendations
-- ✅ Body angles displayed
 
 ---
 
@@ -524,97 +430,11 @@ Verify that the posture monitoring system analyzes body angles and provides AI-p
 ✅ **Alerts:**
 - "Bad posture detected for 15 seconds!"
 - Recommendation to correct posture
+![IMG_8471](https://github.com/user-attachments/assets/e302bf22-6bb0-4aba-b73b-71a9c7a14e5c)
 
-### Screenshot Requirements
+![IMG_8470](https://github.com/user-attachments/assets/5c77afee-b4c7-4ca0-9605-6fb51758dfca)
 
-**SCREENSHOT 3.3c - Bad Posture During Monitoring**
 
-**What to capture:**
-- Person slouching or with poor posture
-- Camera preview showing bad posture
-
-**PLACE SCREENSHOT 3.3c HERE**
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  SCREENSHOT 3.3c - Bad Posture Monitoring               │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  Fall Detection                    FPS: 25              │
-│  ┌──────────────────────────────────────────┐          │
-│  │                                            │          │
-│  │         [Person Slouching]                │          │
-│  │              🙍                            │          │
-│  │         Head tilted forward               │          │
-│  │         Shoulders rounded                 │          │
-│  │         Poor posture                      │          │
-│  │                                            │  Fall: 6%│
-│  └──────────────────────────────────────────┘          │
-│                                                          │
-│          [Stop Monitoring]                              │
-│                                                          │
-│  [Home] [Logs] [Posture] [Settings]                    │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-```
-
-**Annotations:**
-- ✅ Person slouching
-- ✅ Head tilted forward
-- ✅ Poor posture visible
-
----
-
-**SCREENSHOT 3.3d - Posture Analysis Results (Bad)**
-
-**What to capture:**
-- Posture tab showing bad posture analysis
-- Low score (<70)
-- Corrective recommendations
-
-**PLACE SCREENSHOT 3.3d HERE**
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  SCREENSHOT 3.3d - Posture Analysis (Bad)               │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  Posture Analysis                                       │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  Summary                                        │    │
-│  │  Total: 6 | Good: 50% | Avg Score: 72         │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  🤖 Score: 45 | POOR                           │    │
-│  │  Time: 2:47 PM                                  │    │
-│  │  Neck: 145° | Spine: 158° | Shoulders: 8°     │    │
-│  │  ⚠️ Poor posture! Straighten your back and    │    │
-│  │     lift your head. Align shoulders.           │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  🤖 Score: 58 | BAD                            │    │
-│  │  Time: 2:46 PM                                  │    │
-│  │  Neck: 152° | Spine: 165° | Shoulders: 6°     │    │
-│  │  ⚠️ Tilt your head back and straighten spine. │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  [Home] [Logs] [Posture] [Settings]                    │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-```
-
-**Annotations:**
-- ✅ Low scores (45, 58)
-- ✅ Status: POOR, BAD
-- ✅ Warning icon (⚠️)
-- ✅ Corrective recommendations
-- ✅ Body angles show deviation
-- ✅ Summary shows 50% good posture
-
----
 
 ## SECTION 3.4: EMERGENCY ALERT TESTING
 
@@ -787,61 +607,9 @@ Verify that monitoring sessions are correctly logged and displayed.
 - Fall count shows number of detected falls
 - Color indicator: Red if falls detected, Green if no falls
 
-### Screenshot Requirements
 
-**SCREENSHOT 3.5a - Logs Tab with Multiple Sessions**
 
-**What to capture:**
-- Logs tab showing list of sessions
-- Multiple sessions with different durations
-- Fall counts visible
-- Color indicators (red/green)
-
-**PLACE SCREENSHOT 3.5a HERE**
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  SCREENSHOT 3.5a - Session Logs                         │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  Monitoring Logs                                        │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  🔴 2:48 PM                                     │    │
-│  │     Duration: 0m 32s                            │    │
-│  │     Falls: 2                                    │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  🟢 2:45 PM                                     │    │
-│  │     Duration: 1m 15s                            │    │
-│  │     Falls: 0                                    │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  🔴 2:40 PM                                     │    │
-│  │     Duration: 2m 05s                            │    │
-│  │     Falls: 1                                    │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  🟢 2:35 PM                                     │    │
-│  │     Duration: 0m 45s                            │    │
-│  │     Falls: 0                                    │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  [Home] [Logs] [Posture] [Settings]                    │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-```
-
-**Annotations:**
-- ✅ Sessions sorted by time (newest first)
-- ✅ Red indicator (🔴) for sessions with falls
-- ✅ Green indicator (🟢) for sessions without falls
-- ✅ Duration formatted correctly
-- ✅ Fall count accurate
-- ✅ Timestamps displayed
+![IMG_8466](https://github.com/user-attachments/assets/70a44ee9-6d94-40e9-ac64-29c08d607f4b)
 
 ---
 
@@ -883,43 +651,9 @@ Verify that all settings can be configured and are persisted correctly.
 - Emergency contacts list (2-3 contacts)
 - Countdown slider
 - SMS/GPS toggles
+![IMG_8473](https://github.com/user-attachments/assets/5d215feb-a979-4fc1-a5d1-eb12c184173b)
 
-**PLACE SCREENSHOT 3.6a HERE**
 
-```
-┌─────────────────────────────────────────────────────────┐
-│  SCREENSHOT 3.6a - Settings Configuration               │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  Settings                                               │
-│                                                          │
-│  Emergency Contacts                                     │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  👤 John Doe                                    │    │
-│  │     +1 (555) 123-4567              [Delete]    │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  👤 Jane Smith                                  │    │
-│  │     +1 (555) 987-6543              [Delete]    │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  ┌────────────────────────────────────────────────┐    │
-│  │  Name: [________________]                       │    │
-│  │  Phone: [________________]                      │    │
-│  │         [Add Contact]                           │    │
-│  └────────────────────────────────────────────────┘    │
-│                                                          │
-│  Countdown Duration: 20 seconds                         │
-│  ├────────●─────────────┤ (10-30s)                     │
-│                                                          │
-│  ☑️ Enable SMS Alerts                                   │
-│  ☑️ Include GPS Location                                │
-│                                                          │
-│  [Home] [Logs] [Posture] [Settings]                    │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-```
 
 **Annotations:**
 - ✅ 2 emergency contacts configured
