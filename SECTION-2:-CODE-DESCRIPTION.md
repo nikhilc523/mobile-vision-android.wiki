@@ -2673,17 +2673,3 @@ This Fall Detection & Posture Monitoring application is a comprehensive Android 
 - Real-time feedback (FPS, probability)
 - Comprehensive settings
 
----
-
-**Total Files:** 101
-**Total Lines of Code:** ~9,687
-**Languages:** Kotlin (100%)
-**Min SDK:** 26 (Android 8.0)
-**Target SDK:** 34 (Android 14)
-
----
-
-**Document Version:** 1.0
-**Last Updated:** December 1, 2024
-**Author:** Nikhil Chowdary
-**Course:** CS663 Mobile Vision
