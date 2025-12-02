@@ -1,12 +1,4 @@
 
-
-## Fall Detection & Posture Monitoring Android Application
-**Course:** CS663 Mobile Vision  
-**Author:** Nikhil Chowdary  
-**Repository:** https://github.com/nikhilc523/mobile-vision-android
-
----
-
 ## OVERVIEW
 
 This document provides step-by-step instructions for downloading, extracting, opening, and running the Fall Detection Android application. Each step includes screenshots to verify successful execution.
@@ -37,8 +29,8 @@ Before you begin, ensure you have:
 ### Instructions:
 
 1. Log in to Canvas
-2. Navigate to **CS663 → Assignments → Project 1**
-3. Go to the **"Project 1 Turn In"** folder
+2. Navigate to **CS663 → Assignments → Project 2**
+3. Go to the **"Project 2 Turn In"** folder
 4. Locate the submitted ZIP file: `FallDetection.zip` or `mobile-vision-android.zip`
 5. Click **Download**
 
@@ -115,24 +107,10 @@ temp/
 
 ### Screenshot 1.2: Directory View of Extracted Files
 
-**TAKE THIS SCREENSHOT:**
-- Open Finder (macOS) or File Explorer (Windows)
-- Navigate to the `temp` directory
-- Show the extracted folder with all files visible
-- Use "List View" or "Details View" to show file structure
-- Expand the main folder to show key subdirectories
+<img width="726" height="685" alt="Screenshot 2025-12-01 at 9 16 40 PM" src="https://github.com/user-attachments/assets/bec8075d-ad19-489b-a593-81abf9d1d49c" />
 
-**PLACE SCREENSHOT 1.2 HERE**
+<img width="723" height="672" alt="Screenshot 2025-12-01 at 9 17 37 PM" src="https://github.com/user-attachments/assets/3582442b-c94d-4980-ba48-ec79326550c2" />
 
-**What to show in the screenshot:**
-- ✅ `app/` folder
-- ✅ `gradle/` folder
-- ✅ `build.gradle.kts` file
-- ✅ `settings.gradle.kts` file
-- ✅ `gradlew` and `gradlew.bat` files
-- ✅ `README.md` file
-
----
 
 ## STEP 3: OPEN PROJECT IN ANDROID STUDIO
 
@@ -142,10 +120,12 @@ temp/
    - macOS: Open from Applications folder
    - Windows: Start Menu → Android Studio
    - Linux: Run `studio.sh` from installation directory
+<img width="782" height="638" alt="Screenshot 2025-12-01 at 9 19 09 PM" src="https://github.com/user-attachments/assets/65819f0a-99b7-451a-a1fd-474d4571dc26" />
 
 2. **Open the Project**
    - Click **"Open"** on the welcome screen
    - OR: File → Open (if Android Studio is already running)
+<img width="772" height="578" alt="Screenshot 2025-12-01 at 9 19 44 PM" src="https://github.com/user-attachments/assets/f653fa2c-bad7-4894-8981-e7877678346a" />
 
 3. **Navigate to the extracted folder**
    - Browse to: `temp/FallDetection/` (or `temp/mobile-vision-android/`)
@@ -165,23 +145,7 @@ temp/
      - Project files
 
 ### Screenshot 1.3: Android Studio with Project Open
-
-**TAKE THIS SCREENSHOT:**
-- Show Android Studio with the project fully loaded
-- Make sure the project structure is visible in the left panel
-- Expand `app/src/main/java/edu/cs663/falldetect/` to show source files
-- Show the Gradle sync is complete (no loading bars)
-- Show the toolbar with the Run button (green ▶️)
-
-**PLACE SCREENSHOT 1.3 HERE**
-
-**What to show in the screenshot:**
-- ✅ Project name in the title bar
-- ✅ Project structure panel on the left
-- ✅ Key folders expanded: `app/`, `java/`, `edu.cs663.falldetect/`
-- ✅ Some key files visible: `MainActivity.kt`, `HomeFragment.kt`, etc.
-- ✅ Gradle sync complete (status bar shows "Ready")
-- ✅ Green Run button (▶️) in the toolbar
+<img width="1246" height="661" alt="Screenshot 2025-12-01 at 9 22 55 PM" src="https://github.com/user-attachments/assets/246fd81b-b1be-4ee2-8b2b-d6e6d6cb3758" />
 
 ---
 
@@ -393,26 +357,7 @@ The app uses Google Gemini API for posture analysis. The API key is included in 
 
 ---
 
-## SUMMARY
-
-You have successfully:
-- ✅ Downloaded the code from Canvas
-- ✅ Extracted the files to a temp directory
-- ✅ Opened the project in Android Studio
-- ✅ Built and ran the application on your device
-- ✅ Verified all features are working
-
-The Fall Detection app is now running and ready for testing!
 
 ---
 
-**For questions or issues, please contact:**  
-Nikhil Chowdary  
-Email: [your-email@example.com]  
-GitHub: https://github.com/nikhilc523/mobile-vision-android
-
----
-
-**Document Version:** 1.0  
-**Last Updated:** December 1, 2024
 
